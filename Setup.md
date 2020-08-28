@@ -34,7 +34,7 @@ You will need to attach (by right clicking) "Clean" to "Clean Build" and "Compil
 
 [[/images/NUKE_TaskRunnerExplorer.png|Example]]
 
-If for some reason the build is failing, you can debug it (like a normal C# project) by clicking the gear icon on the left of the Task Runner Explorer show in my screenshot.
+If for some reason the build is failing, you can debug it (like a normal C# project) by clicking the gear icon on the left of the Task Runner Explorer shown in my screenshot.
 
 **Building assets manually** - If you do not want to do that or cannot do that, you will need to run the `_build` project every time you want to build assets.
 It's a normal C# project, so you would run it like you would any other program.
