@@ -30,7 +30,7 @@ You can set this up in two ways:
 **Building assets automatically** - You will need an extension in your IDE to support NUKE build, (for Visual Studio, it's called `NUKE Support`), and will need to attach it to the build process (for Visual Studio, you use the `Task Runner Explorer (Ctrl+Alt+Bkspce)`).
 In Visual Studio, you will need to attach it to the Task Runner Explorer each time Visual Studio starts.
 I'm not sure if it's a bug or not, but that's the way it is.
-You will need to attach (by right clicking) "Clean" to "Clean" and "Compile" to "Before Build".
+You will need to attach (by right clicking) "Clean" to "Clean Build" and "Compile" to "Before Build".
 
 [[/images/NUKE_TaskRunnerExplorer.png|Example]]
 
