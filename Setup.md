@@ -14,7 +14,7 @@ Folder
   - PokemonBattleEngine
   - PokemonGameEngine
 ```
-Alternatively, you can download just the [PKMN sprites folder](https://github.com/Kermalis/PokemonBattleEngine/tree/master/Shared%20Assets/PKMN) from PokemonBattleEngine's repository and update the [PokemonGameEngine.csproj](../../blob/master/PokemonGameEngine/PokemonGameEngine.csproj) file. The line you're looking for is this:
+Alternatively, you can download just the [PKMN sprites folder](https://github.com/Kermalis/PokemonBattleEngine/tree/master/Shared%20Assets/PKMN) from PokemonBattleEngine's repository and update the [PokemonGameEngine.csproj](https://github.com/Kermalis/PokemonGameEngine/blob/master/PokemonGameEngine/PokemonGameEngine.csproj) file. The line you're looking for is this:
 ```
 <EmbeddedResource Include="..\..\PokemonBattleEngine\Shared Assets\PKMN\**\*.*">
   <Link>Assets\Pkmn\%(RecursiveDir)%(FileName)%(Extension)</Link>
