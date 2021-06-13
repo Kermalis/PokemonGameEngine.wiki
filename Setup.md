@@ -2,8 +2,8 @@
 
 ### .NET
 
-The game engine itself uses `.NET Framework 4.8` or `.NET Core 3.1` (it multi-targets).
-You will need the developer kits for whichever one(s) you will use.
+The game engine itself uses `.NET 5.0`.
+You will need the developer kit for it.
 
 ### Sprites
 
