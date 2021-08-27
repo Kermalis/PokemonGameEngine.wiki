@@ -1,7 +1,7 @@
 # Overview
 Sound in this engine is manually mixed together without any libraries. It works in the most basic way by mixing the samples together and performing volume calculations. This all happens in [SoundChannel.cs](../blob/master/PokemonGameEngine/Sound/SoundChannel.cs).
 
-## Support
+## Supported files & formats
 Only .wav files are supported, and not compressed ones either. But 8-bit, 16-bit, and 32float are supported, mono and stereo. 24-bit is not, and 32-bit PCM is not, and more than 2 channels are not. 8-bit is currently only used for the Pokémon cries (they are mono), and 16-bit is supported with the idea being you can use it for sfx or music.
 
 ## Recommendations
