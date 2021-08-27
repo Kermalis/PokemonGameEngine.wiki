@@ -35,7 +35,7 @@ However, if you are making quieter music, such as a museum theme similar to Ruby
 But for regular music, these are the levels I aim for.
 In the end, it's a creative process so there are no rules, and it's up to you and the feeling you want to create for your game.
 
-*Fun fact: A louder piece of music uploaded to one of these services will sound worse than if was uploaded quieter, due to them looking at LUFS and converting based on that.*
+*Fun fact: A louder piece of music uploaded to one of these services will sound worse than if it was uploaded quieter due to them looking at LUFS and converting based on that.*
 
 ## How to prepare looping sounds
 Music isn't the only thing you can loop, but the way you create a looping .wav is going to depend on the tools available to you.
@@ -44,13 +44,13 @@ The loop is determined in [WaveFileData.cs](../blob/master/PokemonGameEngine/Sou
 The `smpl` chunk of the .wav, if present, is where the loop is checked.
 Only very basic `smpl` chunks are loaded by the game, since a lot of its features are not necessary for us.
 You can look in the code to see which offsets the loop is loaded from, but you won't need to do this if you follow my example below.
-The code checks if there is either 0 or 1 loop points available.
+The code checks if there are either 0 or 1 loop point(s) available.
 If there are more than 1, it throws an exception instead.
 So if there is 1 loop point defined, then that will be the loop to use and it will load the loop start and end from the next data.
 A majority of the data (like play count) is not loaded because it's not needed.
 It's as simple and as complicated as that.
 ### Example of exporting a loop using FL Studio
-I use FL Studio to create the default music and also to export them with loops, so this example will only use FL Studio and nothing else.
+I use FL Studio to create the default music and also to export them with loops, so this example will use FL Studio and nothing else.
 When I am making the music and I know where the loop will be, I place a playlist marker where the loop goes and another at the end.
 It doesn't matter what type of playlist marker you use though.
 You add markers by pressing `Alt+T` and dragging them to the correct spot.
@@ -59,7 +59,7 @@ You can change the type of a playlist marker by right clicking it.
 [[/images/FLLoopTutorial1.png|Example1]]
 
 It is at this step where you need to know whether your end point will "cut" right there, meaning everything after it will not be included in the .wav, or if you want the trailing effects to wrap over the loop start.
-One case you'd want the trailing effects to wrap over the loop start would be if the loop start was exactly at the beginning of the music.
+One case where you'd want the trailing effects to wrap over the loop start would be if the loop start was exactly at the beginning of the music.
 Knowing which kind of end loop you want will be important for when you export the music.
 I make sure to name the end marker with "cut" or "wrap" in the name so I remember even if I don't work on the music for a long time.
 Once you're ready to export, export the music as a wave file.
