@@ -1,4 +1,5 @@
-## The [WorldConstants.cs](../blob/master/PokemonGameEngine/World/WorldConstants.cs) file contains a partial `Overworld` class and other world-related enums. It's used in the _build, MapEditor, and game, so changes are automatically shared between projects.
+# Overview
+**The [WorldConstants.cs](../blob/master/PokemonGameEngine/World/WorldConstants.cs) file contains a partial `Overworld` class and other world-related enums. It's used in the _build, MapEditor, and game, so changes are automatically shared between projects.**
 
 ### Overworld class
 
