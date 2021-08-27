@@ -14,9 +14,10 @@ Folder
 ```
 Alternatively, you can download just the [PKMN sprites folder](https://github.com/Kermalis/PokemonBattleEngine/tree/master/Shared%20Assets/PKMN) from PokemonBattleEngine's repository and update the [PokemonGameEngine.csproj](../blob/master/PokemonGameEngine/PokemonGameEngine.csproj) file. The line you're looking for is this:
 ```
-<EmbeddedResource Include="..\..\PokemonBattleEngine\Shared Assets\PKMN\**\*.*">
-  <Link>Assets\Pkmn\%(RecursiveDir)%(FileName)%(Extension)</Link>
-</EmbeddedResource>
+<ContentWithTargetPath Include="..\..\PokemonBattleEngine\Shared Assets\PKMN\**\*.*">
+	<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	<TargetPath>Assets\Pkmn\%(RecursiveDir)%(FileName)%(Extension)</TargetPath>
+</ContentWithTargetPath>
 ```
 Update this to point to the animated sprites folder you downloaded. The sprites use a specific naming scheme, so do not rename them unless you are going to edit the sprite loading functions.
 
