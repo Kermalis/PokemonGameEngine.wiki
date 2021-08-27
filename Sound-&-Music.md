@@ -19,7 +19,7 @@ If you want to save space on a drive, then choose 16-bit PCM instead, since the 
 
 [[/images/YouleanLoudnessMeter.png|YLM]]
 
-This shows you how loud your music is in terms of LUFS, or Loudness Units per Full Scale.
+This shows you how loud your music is in terms of LUFS, or Loudness Units relative to Full Scale.
 So this will create a LUFS metric that compares all parts of your song's loudness together.
 It's only accurate if you feed it the whole track though.
 LUFS is the metric that all streaming services, such as YouTube, Spotify, Soundcloud, etc., use to evaluate your music, so everything on their platform can be around the same loudness.
