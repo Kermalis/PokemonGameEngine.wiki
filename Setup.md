@@ -1,11 +1,9 @@
-## Setup
-
-### .NET
+## .NET
 
 The game engine itself uses `.NET 5.0`.
 You will need the developer kit for it.
 
-### Sprites
+## Sprites
 
 **Animated Pokémon sprites** - The game by default shares the animated .gif files used in [PokemonBattleEngine](https://github.com/Kermalis/PokemonBattleEngine). You can download the PokemonBattleEngine repository and place it in the same directory as the PokemonGameEngine repository.
 The file path would look like this:
@@ -22,7 +20,7 @@ Alternatively, you can download just the [PKMN sprites folder](https://github.co
 ```
 Update this to point to the animated sprites folder you downloaded. The sprites use a specific naming scheme, so do not rename them unless you are going to edit the sprite loading functions.
 
-### Assets
+## Assets
 
 The assets are built using [NUKE build](https://github.com/nuke-build/nuke).
 You can set this up in two ways:
