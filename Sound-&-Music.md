@@ -13,7 +13,7 @@ But 8-bit, 16-bit, and 32float are supported, mono and stereo.
 **Bit Depth:** It's recommended that for music you choose to use 32float stereo.
 The reason 32float is recommended over 16-bit PCM is not because you can tell the difference when listening, but because there will be less rounding errors when dealing with volume at the mixing level.
 It's not going to be a big deal but it's way easier.
-If you want to save space on a drive, then choose 16-bit PCM instead, since the quality difference will be negligible.
+If you want to save space on a drive, or reduce the amount of data being read from the drive during runtime (since the audio is loaded as it's needed by a stream), then choose 16-bit PCM instead, since the quality difference will be negligible.
 
 **Volume:** What I do for the music is use a free DAW plugin called "Youlean Loudness Meter 2".
 
