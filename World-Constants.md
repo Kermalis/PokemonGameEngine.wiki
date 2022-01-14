@@ -18,7 +18,7 @@ If you increase or decrease the amount of elevations, you should add/remove elev
 **Do not change the amount of elevations to 0.**
 
 **Sub-Layers** - You can reduce the amount of sub-layers without anything breaking (other than blocks that use those sub-layers).
-If you want to raise the maximum amount of sub-layers past 256, you'll need to edit the map editor and game to use `ushort`s (or whatever data type will support the amount of elevations) instead of `byte`s from the layout.
+If you want to raise the maximum amount of sub-layers past 256, you'll need to edit the map editor and game to use `ushort`s (or whatever data type will support the amount of layers) instead of `byte`s from the layout.
 It's pretty simple actually, since you do not need to edit the map drawing code or anything else.
 **Do not change the maximum amount of sub-layers to 0.**
 
