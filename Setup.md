@@ -1,7 +1,7 @@
 ## .NET
 
 The game engine itself uses `.NET 6.0`.
-You will need the developer kit for it.
+You will need the developer kit for it, but your IDE usually will provide it for you during setup.
 You will also need an OS that has OpenGL 4.2 drivers (for your GPU or integrated graphics on your CPU).
 OpenGL is used since https://github.com/Kermalis/PokemonGameEngine/pull/66
 
@@ -20,10 +20,19 @@ Update the path there to point to the animated sprites folder you downloaded. Th
 
 ## Assets
 
-The assets are built using [NUKE build](https://github.com/nuke-build/nuke).
+The assets are resources the game uses, such as scripts, images, text files, etc.
+The release build of the game takes all of these assets and places them in an `Assets` folder next to the game binary for direct access, and this is how you'd distribute your game easily; just copy the entire game's folder including the assets.
+However, the debug build of the game will access the assets from their rightful locations on your system, which makes the build take less time and also saves space on your drive (currently around 400MB) since they're not being copied.
+
+Certain assets need to be built into a way the game can understand.
+For example, all scripts are stored in .txt files for the developer to easily change.
+However, the game reads all of the scripts as a single binary file, which saves space and processing time.
+These assets need to be built every time they are changed before you run the game because their original formats (json, txt, etc) will not be seen by the game by default and are not copied to the release `Assets` folder.
+
+Those assets are built using [NUKE build](https://github.com/nuke-build/nuke).
 You can set this up in two ways:
 
-**Building assets automatically (currently not available for Visual Studio 21)** - You will need an extension in your IDE to support NUKE build, (for Visual Studio and Visual Studio Code, it's called [NUKE Support](https://marketplace.visualstudio.com/items?itemName=nuke.visualstudio)), and will need to attach it to the build process (for Visual Studio, you use the `Task Runner Explorer (Ctrl+Alt+Bkspce)`).
+**Building assets automatically (currently not available for Visual Studio 2022)** - You will need an extension in your IDE to support NUKE build, (for Visual Studio and Visual Studio Code, it's called [NUKE Support](https://marketplace.visualstudio.com/items?itemName=nuke.visualstudio)), and will need to attach it to the build process (for Visual Studio, you use the `Task Runner Explorer (Ctrl+Alt+Bkspce)`).
 In Visual Studio, you will need to attach it to the Task Runner Explorer each time Visual Studio starts.
 I'm not sure if it's a bug or not, but that's the way it is.
 You will need to attach (by right clicking) "Clean" to "Clean Build" and "Compile" to "Before Build".
