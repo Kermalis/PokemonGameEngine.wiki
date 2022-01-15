@@ -1,7 +1,8 @@
 ## .NET
 
-The game engine itself uses `.NET 5.0`.
+The game engine itself uses `.NET 6.0`.
 You will need the developer kit for it.
+You will also need an OS that has OpenGL 4.2 drivers (for your GPU or integrated graphics on your CPU).
 
 ## Sprites
 
