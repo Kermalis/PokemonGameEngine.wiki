@@ -11,7 +11,10 @@ MapLayouts are the unique visual of what you see and identify with a place, so t
 So, each Pokémon Center location would be its own Map (which defines NPCs, events, encounters, etc), but all of those Maps would use the same MapLayout you design one time in the MapEditor.
 
 ## Concept - Visible Maps & Current Map
-Simply put, the current map is going to be whatever Map the CameraObj is on.
+The PlayerObj & CameraObj can be in separate blocks, even while crossing maps, but warping to another Map is only possible if they're attached.
+Other Objs cannot warp.
+
+Simply put, the "current map" is whatever Map the CameraObj is on.
 This affects:
 * Which Maps are considered visible
 * Whether the DayTint is active
@@ -23,9 +26,8 @@ However, there are exceptions that use the PlayerObj's Map instead because it ma
 * Whether the player can fly/teleport/dig etc
 * Battle weather (will change in the future when Weather is a globally changeable thing)
 
-Warping to another Map is only possible if the PlayerObj & CameraObj are attached.
-Other Objs cannot warp.
-Obj movement and interaction (such as encountering Pokémon and talking to signs) happens on each of their Maps and MapLayouts and is not relevant to this topic.
+Obj movement and interaction (such as encountering Pokémon and talking to signs) happens on the individual Objs' Map/MapLayout and is not relevant to this topic.
+An Obj attempting to move into an unloaded Map is considered undefined behavior.
 
 Visible Maps are any Map that is... visible on the screen.
 These are dynamically determined every frame (see below).
