@@ -30,7 +30,7 @@ Obj movement and interaction (such as encountering Pokémon and talking to signs
 An Obj attempting to move into an unloaded Map is considered undefined behavior.
 
 Visible Maps are any Map that is... visible on the screen.
-These are dynamically determined every frame (see below).
+These are dynamically determined every frame; more on that later.
 
 ## How things are loaded
 The Maps themselves only store map details, encounters, connections, events, and their layout.
