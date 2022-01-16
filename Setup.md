@@ -32,5 +32,13 @@ However, the game reads all of the scripts as a single binary file, which saves 
 These assets need to be built every time they are changed before you run the game because their original formats (.json/.txt etc) will not be seen by the game by default and are not copied to the release `Assets` folder.
 
 Those assets are built using [NUKE build](https://github.com/nuke-build/nuke).
+
+### Setting up or updating NUKE
+If you run `_build` and see that it asks you to update (after you updated the nuget package), then follow the instructions provided to update the tool.
+If it asks you to update configuration, make sure you do that because you will get errors if you forget to.
+You can skip the "global" configuration update, since this just adds an unnecessary `global.json` to the solution directory.
+
+### Building the assets with NUKE
 To build the assets, you will need to run the `_build` project every time you want to build assets.
-It's a normal C# project, so you would run it like you would any other program, and can debug it normally.
+It's a normal C# project, so you would run it like you would any other program, and can debug it normally if you had to.
+The build command to run is specified in `Main()` in [Build.cs](../blob/master/PokemonGameEngine/nukebuild/Build.cs), so you can change which command to run, such as cleaning the assets or building only specific assets.
