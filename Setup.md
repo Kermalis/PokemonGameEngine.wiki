@@ -7,9 +7,9 @@ OpenGL 4.2 was released on August 8th, 2011, so... you probably don't have to wo
 OpenGL is used since **EXECUTING ORDER 66** (https://github.com/Kermalis/PokemonGameEngine/pull/66).
 There is a release on the repository that contains the old software renderer version.
 
-## Sprites
+## Pokémon Sprites
 
-**Animated Pokémon sprites** - The game by default shares the animated .gif files and minisprite .png files used in [PokemonBattleEngine](https://github.com/Kermalis/PokemonBattleEngine). You can download the PokemonBattleEngine repository and place it in the same directory as the PokemonGameEngine repository.
+The game by default shares the animated (.gif) files and mini-sprite (.png/.txt) files used in [PokemonBattleEngine](https://github.com/Kermalis/PokemonBattleEngine). You can download the PokemonBattleEngine repository and place it in the same directory as the PokemonGameEngine repository.
 The file path would look like this:
 ```
 - Base Folder
@@ -29,7 +29,7 @@ However, the debug build of the game will access the assets from their rightful 
 Certain assets need to be built into a way the game can understand.
 For example, all scripts are stored in .txt files for the developer to easily change.
 However, the game reads all of the scripts as a single binary file, which saves space and processing time.
-These assets need to be built every time they are changed before you run the game because their original formats (json, txt, etc) will not be seen by the game by default and are not copied to the release `Assets` folder.
+These assets need to be built every time they are changed before you run the game because their original formats (.json/.txt etc) will not be seen by the game by default and are not copied to the release `Assets` folder.
 
 Those assets are built using [NUKE build](https://github.com/nuke-build/nuke).
 You can set this up in two ways:
