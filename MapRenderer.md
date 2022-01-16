@@ -57,10 +57,10 @@ Once the MapRenderer decides what blocks it needs to render and where, it just t
 
 Every frame, the [MapRenderer.cs](../blob/master/PokemonGameEngine/Render/World/MapRenderer.cs) has a job to do:
 * Figure out which blocks are currently visible
-* Unload MapLayouts that are no longer visible
-* Load MapLayouts that are newly visible
+* Mark Maps as no longer visible
+* Mark Maps as newly visible
 * Render every visible MapLayout
-* Render border blocks
+* Render border blocks where the gaps are
 * Render every visible VisualObj
 * Combine all of these rendered elevation layers into the final product
 
