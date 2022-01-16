@@ -78,3 +78,7 @@ Finally, each elevation layer is pasted to the screen, with the block frame buff
 This is what allows VisualObjs to appear below the above elevations but above their current elevation's blocks.
 
 The debug MapRenderer just renders text and rectangles to a separate frame buffer and then adds that to the screen after.
+
+## Limitations
+* You cannot use more than `GLTextureUtils.MAX_ACTIVE_TEXTURES` Tilesets per Blockset, but that's more than you'll ever use at once anyway
+* An infinite hallway of the same map connecting to itself does not work
