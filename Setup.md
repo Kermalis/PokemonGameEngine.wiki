@@ -1,4 +1,4 @@
-## .NET
+## System Requirements
 
 The game engine itself uses `.NET 6.0`.
 You will need the developer kit for it, but your IDE usually will provide it for you during setup.
