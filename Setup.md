@@ -3,7 +3,9 @@
 The game engine itself uses `.NET 6.0`.
 You will need the developer kit for it, but your IDE usually will provide it for you during setup.
 You will also need an OS that has OpenGL 4.2 drivers (for your GPU or integrated graphics on your CPU).
-OpenGL is used since https://github.com/Kermalis/PokemonGameEngine/pull/66
+OpenGL 4.2 was released on August 8th, 2011, so... you probably don't have to worry about it being available on your system.
+OpenGL is used since EXECUTING ORDER 66 (https://github.com/Kermalis/PokemonGameEngine/pull/66).
+There is a release on the repository that contains the old software renderer version.
 
 ## Sprites
 
