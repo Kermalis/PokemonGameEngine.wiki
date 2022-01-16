@@ -2,6 +2,8 @@
 Here you can read about the topic you're interested in.
 Most things have changed since order 66 (https://github.com/Kermalis/PokemonGameEngine/pull/66), and you can read about the process on that pull, since that is basically its own blog entry.
 
+As the engine grows, I will add more topics that I feel could benefit from their own pages.
+
 ## Setup
 To read about the setup process, [click here](Setup).
 
