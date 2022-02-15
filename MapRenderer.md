@@ -11,10 +11,13 @@ MapLayouts are the unique visual of what you see and identify with a place, so t
 So, each Pokémon Center location would be its own Map (which defines NPCs, events, encounters, etc), but all of those Maps would use the same MapLayout you design one time in the MapEditor.
 
 ## Concept - Visible Maps & Current Map
-The PlayerObj & CameraObj can be in separate blocks, even while crossing maps, but warping to another Map is only possible if they're attached.
+The camera is always following an Obj, whether it's the PlayerObj or not.
+An invisible Obj called `CameraObj` can be created with the script command `CreateCameraObj`.
+The attached Obj is stored in `OverworldGUI.Instance.CamAttachedTo` and is never null.
+The PlayerObj and the camera's Obj can be in separate blocks, even while crossing maps, but warping to another Map is only possible if PlayerObj is attached.
 Other Objs cannot warp.
 
-Simply put, the "current map" is whatever Map the CameraObj is on.
+Simply put, the "current map" is whatever Map the camera's Obj is on.
 This affects:
 * Which Maps are considered visible
 * Whether the DayTint is active
