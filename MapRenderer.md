@@ -13,6 +13,7 @@ So, each Pokémon Center location would be its own Map (which defines NPCs, even
 ## Concept - Visible Maps & Current Map
 The camera is always following an Obj, whether it's the PlayerObj or not.
 An invisible Obj called `CameraObj` can be created with the script command `CreateCameraObj`.
+An example of how to use it is in the test script `@Test_GroudonBattle`.
 The attached Obj is stored in `OverworldGUI.Instance.CamAttachedTo` and is never null.
 The PlayerObj and the camera's Obj can be in separate blocks, even while crossing maps, but warping to another Map is only possible if PlayerObj is attached.
 Other Objs cannot warp.
