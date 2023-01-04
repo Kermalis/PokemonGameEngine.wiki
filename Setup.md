@@ -41,4 +41,4 @@ You can skip the "global" configuration update, since this just adds an unnecess
 ### Building the assets with NUKE
 To build the assets, you will need to run the `_build` project every time you want to build assets.
 It's a normal C# project, so you would run it like you would any other program, and can debug it normally if you had to.
-The build command to run is specified in `Main()` in [Build.cs](../blob/master/PokemonGameEngine/nukebuild/Build.cs), so you can change which command to run, such as cleaning the assets or building only specific assets.
+The build command to run is specified in `Main()` in [Build.cs](../blob/master/nukebuild/Build.cs), so you can change which command to run, such as cleaning the assets or building only specific assets.
